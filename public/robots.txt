@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# TODO: Add your deployed sitemap URL once live
+# Sitemap: https://example.com/sitemap.xml
