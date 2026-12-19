@@ -1,4 +1,0 @@
-src/assets/christmas.mp4 filter=lfs diff=lfs merge=lfs -text
-src/assets/parking.mp4 filter=lfs diff=lfs merge=lfs -text
-src/assets/randomJoke.mp4 filter=lfs diff=lfs merge=lfs -text
-src/assets/ticTacToe.mp4 filter=lfs diff=lfs merge=lfs -text
