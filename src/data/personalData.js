@@ -14,7 +14,7 @@ export const personalData = {
     github: 'https://github.com/selvapriya22',
     email: 'https://mail.google.com/mail/?view=cm&fs=1&to=selvapriyav7%40gmail.com',
   },
-  resumePath: '/src/assets/Selvapriya V.pdf',
+  resumePath: '/resume/SELVAPRIYA%20V.pdf',
   educationSummary: {
     degree: 'B.Tech in Computer Science and Engineering',
     institution: 'Muslim Association College of Engineering, Venjaramoodu',

@@ -34,7 +34,7 @@ npm run preview
 - `src/data/projectsData.js`: `overview`, `problem`, `features[]`, `techStack[]` (for Canteen Automation System and Hospital Management System), `screenshots[]`, `githubUrl`, and `liveUrl` for each project.
 
 ### 3. Add Static Assets (`public/`)
-- **Resume PDF:** `public/resume/Selvapriya_V_Resume.pdf` (linked by Hero and Contact download buttons).
+- **Resume PDF:** `public/resume/SELVAPRIYA V.pdf` (linked by Hero and Contact download buttons).
 - **Profile Photo:** `public/images/profile.jpg` (optional; `ProfileCard` falls back to `SV` initials if omitted).
 - **Project Screenshots:** place images under `public/images/projects/<slug>/` and reference them in `src/data/projectsData.js`.
 - **Social Preview & Favicon:** replace `public/og-image.svg` with a `1200x630` PNG (`public/og-image.png`) and update `og:image` / `twitter:image` in `index.html`, plus `public/favicon.svg` if desired.
